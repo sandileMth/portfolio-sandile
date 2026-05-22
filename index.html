@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sandile Mthethwa | Developer Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="navbar">
+            <img src="juneTech.jpeg" alt="june tech logo" class="logo">
+            <nav>
+                <ul class="nav-links">
+                    <li><a href="#About-Me">About Me</a></li>
+                    <li><a href="#My-Projects">Projects</a></li>
+                    <li><a href="#Contact-Me">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <!-- The Recruiter Hook Header -->
+        <section id="Hero" class="flex-column flex-center">
+            <h1>Sandile Mthethwa</h1>
+            <p class="role-title">Full Stack Developer</p>
+            <p class="stack-badges">React • Node.js • Angular • PHP • MySQL • AWS Cloud</p>
+        </section>
+
+        <!-- Selected Work Feed -->
+        <section id="My-Projects" class="section-padding flex-column">
+            <h2>Selected Work</h2>
+            <div class="projects-container">
+                
+                <article class="project-card featured">
+                    <div class="card-title-group">
+                        <h3>The Denim Collective Store</h3>
+                        <span class="tech-tag">Live App</span>
+                    </div>
+                    <p>A premium retail digital catalog featuring custom size selection, shopping cart state persistence, sliding cart drawer, and custom sandbox payment gateway logic.</p>
+                    <a href="https://main.d3txzacdz3p0yx.amplifyapp.com/" target="_blank" class="live-btn">Launch Live Web Store →</a>
+                </article>
+
+                <article class="project-card featured">
+                    <div class="card-title-group">
+                        <h3>Gourmet Recipe Interface</h3>
+                        <span class="tech-tag">Live App</span>
+                    </div>
+                    <p>A single-page recipe application featuring an interactive ingredients checklist counter, a digital kitchen countdown timer utility, and a fluid dark-mode switcher script.</p>
+                    <a href="https://main.d1n5wmwvn7xzte.amplifyapp.com/" target="_blank" class="live-btn">Launch Live Application →</a>
+                </article>
+
+                <article class="project-card">
+                    <h3>Student Registration System</h3>
+                    <p>Built a secure full-stack database system using PHP and MySQL with prepared security statements, dynamic user interface features, and automated jsPDF document generation loops.</p>
+                </article>
+
+                <article class="project-card">
+                    <h3>Smart Retail System Core</h3>
+                    <p>Developed an architectural retail checkout system featuring core cart tracking algorithms, cryptographically safe hashing credential storage, and modular file validations.</p>
+                </article>
+
+                <article class="project-card">
+                    <h3>Task Manager Web App</h3>
+                    <p>Developed an Angular-based task application with complete CRUD functionalities, reactive layout form validation structures, and local endpoint data simulation layers.</p>
+                </article>
+
+                <article class="project-card">
+                    <h3>Calculator with CRUD Operations</h3>
+                    <p>Developed a scientific calculator application using Java and JavaFX with calculation history tracking modules, exception error traps, and object-oriented programming principles.</p>
+                </article>
+            </div>
+        </section>
+
+        <!-- About Me Section -->
+        <section id="About-Me" class="section-padding flex-column flex-center">
+            <h2>About Me</h2>
+            <p class="about-text">
+                I am a passionate and driven software developer who enjoys turning complex ideas into clean, practical digital solutions. From building full-stack cloud systems to implementing secure application frameworks, I focus on performance, scalability, and user experience.
+            </p>
+        </section>
+
+        <!-- Professional Contact Interface -->
+        <section id="Contact-Me" class="section-padding flex-column">
+            <h2>Contact Me</h2>
+            
+            <div class="contact-info-block">
+               
+                <p>✉️ Email: suspektsushi@gmail.com</p>
+            </div>
+
+            <form action="https://formspree.io" method="POST">
+                <label for="name">Name</label>
+                <input type="text" id="name" name="name" required placeholder="Your Name">
+                
+                <label for="email">Email</label>
+                <input type="email" id="email" name="email" required placeholder="Your Email">
+                
+                <label for="textarea">Your Message</label>
+                <textarea id="textarea" name="message" required rows="4" placeholder="Your Message"></textarea>
+                
+                <button type="submit" class="submit-portfolio-btn">Send Message</button>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Sandile Mthethwa. Hosted via AWS Amplify.</p>
+    </footer>
+    
+</body>
+</html>
